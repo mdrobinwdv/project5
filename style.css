@@ -1,0 +1,468 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.content{
+    height: 150px;
+    width: 100%;
+    background-color: blueviolet;
+    display: flex;
+    position: sticky;
+    top: 0;
+}
+                /* fast part start */
+
+.first{
+    position: relative;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+.content .first img{
+    height: 130px;
+    width: 130px;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+            /* content second part */
+
+.second{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+.second a{
+    font-size: 2rem;
+    color: greenyellow;
+    margin: 5px;
+    text-decoration: none;
+}
+
+
+                  /* button design */
+
+                  
+.second a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}                  
+.second .home{
+    height: 50px;
+    width: 100px;
+    border-radius: 15px;    
+}
+.second .home:hover{
+    height: 70px;
+    width: 130px;
+    border: 3px solid lightgreen;
+    border-radius: 20px;
+    font-size: 2.5rem;
+    color : white;
+}
+.second .about{
+    height: 50px;
+    width: 150px;
+    border-radius: 15px;
+}
+.second .about:hover{
+    height: 70px;
+    width: 180px;
+    border: 3px solid lightgreen;
+    font-size: 2.5rem;
+    color: white;
+}
+.second .education{
+    height: 50px;
+    width: 140px;
+    border-radius: 15px;    
+}
+.second .education:hover{
+    height: 70px;
+    width: 200px;
+    border: 3px solid lightgreen;
+    font-size: 2.5rem;
+    color: white;
+}
+.second .skill{
+    height: 50px;
+    width: 100px;
+    border-radius: 15px;    
+}
+.second .skill:hover{
+    height: 70px;
+    width: 110px;
+    border: 3px solid lightgreen;
+    font-size: 2.5rem;
+    color: white;
+}
+.second .contack{
+    height: 50px;
+    width: 125px;
+    border-radius: 15px;    
+}
+.second .contack:hover{
+    height: 70px;
+    width: 155px;
+    border: 3px solid lightgreen;
+    font-size: 2.5rem;
+    color: white;
+}
+
+                    /* button design end */
+
+
+
+                    /* footer start */
+.footer{
+    height: 620px;
+    width: 100%;
+    background-color: white;
+    /* display: grid;
+    grid-template-columns: 300px auto; */
+}
+.fst-f{
+    height: 620px;
+    width: 300px;
+    background-color: rgb(225, 222, 222);
+    border-right: 1px solid rgb(174, 165, 165);
+    position: absolute;
+    transition: 0.5s ease;
+    transform: translateX(-300px); 
+}
+.footer .fst-f h1{
+    font-size: 2.5rem;
+    color: rgb(14, 14, 14);
+    position: absolute;
+    top: 20px;
+    left: 80px;
+    border-bottom: 2px solid skyblue;
+}
+.footer .fst-f ul{
+    position: absolute;
+    top: 90px;
+    left: 30px;
+}
+
+.footer .fst-f ul li{
+    font-size: 2rem;
+    list-style: none;
+    margin-top: 15px;
+}
+.footer .fst-f ul li a{
+    text-decoration: none;
+}
+.footer .fst-f ul li a i{
+    margin-right: 15px;
+}
+
+input{
+    -webkit-appearance: none;
+    visibility: hidden;
+    display: none;
+}
+span{
+    position: absolute;
+    right: -40px;
+    top: 39px;
+    font-size: 25px;
+    border-radius: 3px;
+    color: #fff;
+    padding: 3px 5px;
+    cursor: pointer;
+    background-color: #000;
+}
+#bars{
+    background: red;
+}
+#check:checked ~ .fst-f{
+    transform: translateX(0);
+    position: absolute;
+    z-index: 1;
+}
+#check:checked ~ .fst-f #bars{
+    display: none;
+}
+
+.footer .fst-f .under{
+    position: absolute;
+    top: 545px;
+    left: 10px;
+}
+.footer .fst-f .under a i{
+    font-size: 2rem;
+    margin-right: 10px;
+    height: 20px;
+    width: 30px;
+}
+#fac{
+    height: 38px;
+    width: 42px;
+    border-radius: 5px;
+    color: #0866ff;
+}
+#git{
+    height: 38px;
+    width: 42px;
+    border-radius: 5px;
+    color: #181616;
+}
+#link{
+    height: 38px;
+    width: 42px;
+    border-radius: 5px;
+    color: #007bb6;
+}
+#mesen{
+    height: 38px;
+    width: 42px;
+    border-radius: 5px;
+    color: #00B2ff;
+}
+#you{
+    height: 38px;
+    width: 42px;
+    border-radius: 5px;
+    color: #FF0000;
+}
+
+/* input desig */
+
+.foot .inp{
+    height: 30px;
+    width: 40px;
+}
+
+                    /* start second f */
+
+.footer .second-f{
+    transition: 0.5s ease;
+}
+#check:checked ~ .second-f{
+    transform: translateX(300px);
+    height: 620px;
+    width: 80.1%;
+    background-color: rgb(241, 241, 244);
+}
+#check:checked ~ .second-f .second-ff{
+    width: 90%;
+}
+.second-f{
+    height: 620px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.second-ff{
+    height: 550px;
+    width: 70%;
+    background-color: aqua;
+    transition: 0.5s ease;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+     
+                        /* second-fff start */
+
+.second-f .second-ff .second-fff{
+    height: 275px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.second-f .second-ff .second-fff .box1 {
+    width: 100%;
+    height: 100%;
+}
+.second-f .second-ff .second-fff .box2 {
+    width: 100%;
+    height: 100%;
+}
+.second-f .second-ff .second-fff .box1 img{
+    height: 100%;
+    width: 100%;
+}
+.second-f .second-ff .second-fff .box2 img{
+    height: 100%;
+    width: 100%;
+}
+
+
+                            /* second-ffff start */
+
+
+.second-f .second-ff .second-ffff{
+    width: 100%;
+    height: 275px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+.second-f .second-ff .second-ffff p{
+    font-size: 2rem;
+    color: red;
+    padding: 10px;
+}
+
+.container .ele h1{
+    text-align: center;
+    font-size: 6rem;
+}
+
+
+.ebox{
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.eboxx{
+    width: 90%;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-gap: 10px;
+
+}
+.eboxx div{
+    height: 350px;
+    grid-gap: 10px;
+}
+.eboxx div:hover{
+    border: 2px solid black;
+    border-radius: 10px;
+}
+.eboxx div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.eboxx div img{
+    height: 210px;
+    width: 250px;
+}
+.eboxx div h1{
+    color: red;
+}
+            /* botoomcontainer start */
+
+.container .bottomcontainer{
+    height: 600px;
+    width: 100%;
+    background-color: rgb(59, 158, 94);
+    display: grid;
+    grid-template-columns: 600px auto;
+}
+.bottomcontainer .div1 .dipimg{
+    height: 600px;
+    width: 600px;
+}
+.bottomcontainer .div1 .dipimg img{
+    height: 100%;
+    width: 100%;
+}
+.bottomcontainer .div2{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: auto auto;
+    position: relative;
+}
+.bottomcontainer .div2 .text1 h1 {
+    margin: 50px 0 25px 25px;
+    padding: 10px;
+    color: white;
+}
+.bottomcontainer .div2 .text1 h2{
+    margin: 5px 0 0 25px;
+    padding: 10px;
+    color: #c8d5da;
+}
+.bottomcontainer .div2 .text2 h1 {
+    margin: 50px 0 25px 25px;
+    padding: 10px;
+    color: white;
+}
+.bottomcontainer .div2 .text2 h2{
+    margin: 5px 0 0 25px;
+    padding: 10px;
+    color: #c8d5da;
+}
+
+.bottomcontainer .div2 .linking{
+    position: absolute;
+    bottom: 10px; 
+}
+.bottomcontainer .div2 .linking{
+    height: 130px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto auto auto auto;
+
+}
+.bottomcontainer .div2 .linking a{
+    height: 50%;
+    width: 50%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    text-decoration: none;
+}
+.bottomcontainer .div2 .linking a i{
+    font-size: 3.3rem;
+}
+.bottomcontainer .div2 .linking #face{
+    color: #0866ff;
+}
+.bottomcontainer .div2 .linking  #gith{
+    color: #181616;
+}
+.bottomcontainer .div2 .linking #linki{
+    color: #007bb6;
+}
+.bottomcontainer .div2 .linking #meseng{
+    color: #00B2ff;
+}
+.bottomcontainer .div2 .linking #yout{
+    color: #FF0000;
+}
+
+/* 
+.bottomcontainer .div2 .linking{
+    height: 100px;
+    width: 100%;
+    bottom: 10px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bottomcontainer .div2 .linking a{
+    height: 100px;
+    width: 100%;
+    margin: 5px;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.bottomcontainer .div2 .linking a i{
+    height: 100px;
+    width: 100%;
+    font-size: 3rem;
+    background-color: rgb(224, 141, 18);
+} 
+    */
